@@ -1,0 +1,301 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #f0f9ff 0%, #ecfdf5 100%);
+  color: #1e293b;
+  min-height: 100vh;
+  padding: 24px 16px;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #0284c7;
+  margin-bottom: 6px;
+}
+
+header p {
+  color: #475569;
+  font-size: 0.96rem;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+  border: 1px solid #e2e8f0;
+}
+
+h2 {
+  font-size: 1.15rem;
+  color: #0f172a;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-size: 0.88rem;
+  color: #64748b;
+  margin-top: -8px;
+  margin-bottom: 14px;
+}
+
+.input-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 500px) {
+  .input-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  outline: none;
+  border-color: #0284c7;
+}
+
+.quick-save {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+
+.chips {
+  display: flex;
+  gap: 6px;
+}
+
+.chip {
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.chip:hover {
+  background: #bae6fd;
+}
+
+.result-banner {
+  background: #f8fafc;
+  border: 2px solid #bae6fd;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+}
+
+.result-banner.warning {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.result-label {
+  display: block;
+  font-size: 0.9rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.result-value {
+  display: block;
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #059669;
+  margin: 4px 0;
+}
+
+.result-banner.warning .result-value {
+  color: #dc2626;
+}
+
+.status-message {
+  font-size: 0.92rem;
+  color: #334155;
+  margin-bottom: 14px;
+}
+
+.bar-container {
+  display: flex;
+  height: 14px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e2e8f0;
+  margin-bottom: 8px;
+}
+
+.bar-save {
+  background: #0284c7;
+  transition: width 0.3s ease;
+}
+
+.bar-spend {
+  background: #10b981;
+  transition: width 0.3s ease;
+}
+
+.bar-legend {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  font-size: 0.84rem;
+  color: #475569;
+}
+
+.dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 4px;
+}
+
+.save-dot {
+  background: #0284c7;
+}
+
+.spend-dot {
+  background: #10b981;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 500px) {
+  .inline-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+.btn-primary {
+  background: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #0369a1;
+}
+
+.items-list {
+  list-style: none;
+}
+
+.items-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 14px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #e2e8f0;
+  gap: 10px;
+}
+
+.items-list li.affordable {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.items-list li.expensive {
+  background: #f8fafc;
+  opacity: 0.75;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.item-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.item-status {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.affordable .item-status {
+  color: #15803d;
+}
+
+.expensive .item-status {
+  color: #dc2626;
+}
+
+.item-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-price {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.btn-del {
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.btn-del:hover {
+  color: #ef4444;
+}
